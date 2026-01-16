@@ -1,0 +1,68 @@
+# Build directories
+/build/
+/cmake-build-*/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+
+# Compiled object files
+*.o
+*.obj
+*.lo
+*.lai
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Executables and libraries
+*.exe
+*.out
+*.app
+*.lib
+*.a
+*.la
+*.lo
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Debug files
+*.dSYM/
+*.stackdump
+
+# IDE-specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.user
+*.user.*
+*.sln
+*.VC.db
+*.VC.opendb
+
+# Logs and databases
+*.log
+*.db
+
+# Test files
+Testing/
+*.gcno
+*.gcda
+*.gcov
+
+# Temporary files
+*.tmp
+*.temp
+*.~*
+*~
+Thumbs.db
+.DS_Store
+
+isp-server
